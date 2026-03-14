@@ -1,31 +1,10 @@
 <!DOCTYPE html>
 <html>
   <head>
-        <style>
-            * {
-                padding: 0;
-                margin: 0;
-        
-                background: black;
-            }
-
-            canvas {
-                z-index: 0;
-            }
-
-            img {
-                z-index: 1;
-
-                position: absolute;
-                
-                left: 0;
-                top: 0;
-            }
-        </style>
         <script type="importmap">
         {
             "imports": {
-                "three": "https://unpkg.com/three/build/three.module.js",
+                "three": "https://unpkg.com/three@0.183.0/build/three.module.js",
                 "vertexShader": "./vertexShader.js",
                 "fragmentShader": "./fragmentShader.js"
             }
@@ -33,6 +12,7 @@
         </script>
     </head>
     <body>
+        <canvas class="applicationCanvas" id="glslBlackHoleCanvas" style="background: black; width:100%; max-width: 800px; aspect-ratio: 16/9;"></canvas>
         <script type='module' src="./script.js"></script>
     </body>
 </html>
